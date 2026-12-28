@@ -8,8 +8,8 @@ enum TicketStatus: string
 {
     use HasValues;
 
-    case PENDING = 'pending';
-    case CLASSIFIED = 'classified';
-    case NEEDSREVIEW = 'needs_review';
-    case FAILED = 'failed';
+    case Pending = 'pending';
+    case Classified = 'classified';
+    case NeedsReview = 'needs_review';
+    case Failed = 'failed';
 }
