@@ -60,7 +60,7 @@ class TicketController extends Controller
 
         ClassifyTicket::dispatch($ticket);
 
-        return to_route('tickets.index')->with('success', 'Ticket submitted. The AI is classifying it now.');
+        return to_route('tickets.index')->with('success', 'Ticket submitted. Its status will update below.');
     }
 
     public function correct(CorrectTicketRequest $request, Ticket $ticket): RedirectResponse
